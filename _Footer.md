@@ -13,7 +13,7 @@ Here are the current Archetypes in development:
 
 **3. [Fighter](https://github.com/CosLN/CT-ZERO/wiki/Fighter)**
 
-**## In Review**
+## **In Review**
 
 _4. Assassin_
 _5. Hunter_

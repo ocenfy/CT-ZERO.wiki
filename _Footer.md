@@ -1,4 +1,4 @@
-# Archetypes
+# CT-ZERO
 
 Archetypes here are meant to create a stronger specification on class identity. They designate certain qualities that each class will uphold and should be used as a guideline for what main gameplay players are trying to look for
 
@@ -19,3 +19,7 @@ _4. Assassin_
 _5. Hunter_
 _6. Specialist_
 _7. Secret_
+
+
+## Classes
+[Full List of Classes](https://github.com/CosLN/CT-ZERO/wiki/Classes)

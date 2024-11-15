@@ -7,9 +7,9 @@ Here are the current Archetypes in development:
 
 ***
 
-**1. Warrior**
-**2. Mage**
-**3. Fighter**
+**1. [Warrior](https://github.com/CosLN/CT-ZERO/wiki/Warrior)**
+**2. [Mage](https://github.com/CosLN/CT-ZERO/wiki/Mage)**
+**3. [Fighter](https://github.com/CosLN/CT-ZERO/wiki/Fighter)r**
 
 **## In Review**
 

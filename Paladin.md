@@ -24,7 +24,7 @@ It creates a rippling field that provides a initial shield, movement buff, and d
 
 ***
 
-#### 
+#### Templar
 
 Adjustments:
 

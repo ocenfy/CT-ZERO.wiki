@@ -48,3 +48,34 @@ Attack Patterns:
 Decisive Blow: After a brief delay, swings in a wide arc, dealing heavy damage.
 Shockwave Stomp: Stomps the ground, stunning nearby players.
 Final Judgment (Low HP Mode): Enters a berserker state, increasing speed and chaining attacks.
+
+
+***
+
+
+1. The Abyssal Pact (Combat - Large Arena)
+Enemies: 1 Abyss Knight (Corrupted Elite)
+Description: A fallen knight infused with abyssal energy. Its attacks leave lingering shadow trails that deal damage over time.
+Attack Patterns:
+Void Lunge: A rapid dash that leaves a damaging shadow trail.
+Abyssal Riposte: If struck mid-attack, counters with a shockwave.
+Dark Collapse (Low HP Mode): Causes the arena to darken, limiting vision while summoning shadow copies that mimic its attacks.
+Reward: High-tier weapons or a rare armor piece infused with abyssal energy.
+
+2. The Warlock’s Gamble (Combat - Large Sky Arena)
+Enemies: 1 High Warlock of the Tower
+Description: A master mage who bends space itself. Uses teleportation and chaotic spells, forcing players to react quickly.
+Attack Patterns:
+Singularity Orbs: Summons floating orbs that explode in sequence.
+Dimensional Rift: Creates a portal that randomly teleports the player.
+Final Trick (Low HP Mode): Splits into two identical warlocks—one is real, the other casts unstable spells that deal massive damage if not dodged.
+Reward: A powerful spell tome or a consumable granting a temporary magical buff.
+
+3. The Living Colossus (Combat - Custom Large Arena)
+Enemies: 1 Granite Colossus
+Description: A towering golem that shifts between stone and molten states, altering attack properties.
+Attack Patterns:
+Crushing Blows: Slow but devastating melee attacks that leave cracks in the floor.
+Molten Surge: Transforms into magma, causing the ground to erupt in flame.
+Obsidian Core (Low HP Mode): Becomes a hybrid of stone and lava, increasing both damage and defense while occasionally summoning lesser rock minions.
+Reward: A unique heavy weapon or a rare defensive artifact.

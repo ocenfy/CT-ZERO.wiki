@@ -182,3 +182,51 @@ Mechanic: Vine walls and falling logs create moving hazards.
 Loot: High-tier enchantments, gear upgrades.
 
 ***
+
+41 - The Inferno’s Edge (Large Arena, Scorching Heat)
+Enemies: 2 Flameborn Titans (Heavy melee strikes, fire shockwaves)
+Mechanic: Intense heat gradually reduces stamina unless the player moves into shaded areas. Random flame bursts ignite the floor.
+
+42 - Frigid Execution (Medium Arena, Freezing Cold)
+Enemies: 3 Ice Revenants (Teleporting melee, freezing breath)
+Mechanic: Players slow over time due to the cold unless standing near heat sources. Ice shards rain down randomly
+.
+43 - Earth’s Collapse (Large Arena, Shifting Terrain)
+Enemies: 1 Mountain Breaker (Massive golem, creates tremors)
+Mechanic: The floor cracks and shifts, causing terrain changes. Fault lines glow before collapsing into pits.
+
+44 - The Unending Swarm (Small Arena, Locust Storm)
+Enemies: 20+ Carrion Scarabs (Weak but overwhelming numbers)
+Mechanic: A dense swarm reduces visibility, and scarabs revive unless their nests are destroyed.
+
+45 - The Storm’s Vanguard (Large Arena, Constant Lightning Strikes)
+Enemies: 2 Thunder Wyverns (Aerial enemies, lightning breath, dive attacks)
+Mechanic: Lightning bolts strike randomly, leaving charged areas that electrocute the player if stepped on.
+
+46 - The Abyssal Maw (Medium Arena, Flooded Battlefield)
+Enemies: 1 Leviathan Spawn (Giant water serpent, massive sweeping attacks)
+Mechanic: Water rises and falls periodically, affecting movement. Tsunami waves crash across the arena.
+
+47 - Ashes and Embers (Medium Arena, Volcanic Eruption)
+Enemies: 1 Infernal Behemoth (Slow, devastating melee, fire breath)
+Mechanic: Lava erupts randomly, and safe zones constantly shift. Rocks fall from the ceiling.
+
+48 - The World Splits (Large Arena, Earthquakes and Geysers)
+Enemies: 3 Riftborn Stalkers (Teleporting, rapid melee strikes)
+Mechanic: Earthquakes shake the arena, causing cracks and fissures. Some parts of the floor collapse entirely.
+
+49 - The Void Within the Wilds (Small Arena, Reality Warping)
+Enemies: 1 Eldritch Bloom (A twisted plant-based boss that alters gravity and space)
+Mechanic: The battlefield shifts between overgrown jungle, frozen tundra, and burning wasteland at random intervals.
+
+50 - Nature’s Final Trial: The End of All Seasons (Massive Arena, Every Mechanic Combined)
+Enemy: The Eternal Warden (The ultimate representation of nature’s will—towering, relentless, and adaptable.)
+
+Phases (Each representing a different environmental disaster):
+
+Phase 1 - Scorching Summer: Heat drains stamina, fire eruptions.
+Phase 2 - Freezing Winter: Slowing cold, ice shards, slippery terrain.
+Phase 3 - Stormfall: Lightning strikes, hurricane winds push the player.
+Phase 4 - Earth’s Wrath: Earthquakes, rockfalls, and shifting terrain.
+Phase 5 - The Final Convergence: All disasters occur at once, the arena becomes a battlefield of fire, ice, storms, and tremors.
+Mechanic: The longer the fight lasts, the environment worsens—turning the battle into a race against time. The boss itself shifts forms, adapting its attacks based on the current phase. Loot: A guaranteed class aspect, endgame weapons, and permanent enhancements.

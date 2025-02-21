@@ -180,3 +180,5 @@ Mechanic: Wind pushes players around randomly.
 Enemy: Wildwood Colossus (Slow but nearly unbreakable, creates barriers)
 Mechanic: Vine walls and falling logs create moving hazards.
 Loot: High-tier enchantments, gear upgrades.
+
+***

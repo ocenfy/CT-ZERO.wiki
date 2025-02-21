@@ -1,6 +1,6 @@
 Floors 1-20:
 
-. Mischief of the Mimics (Combat - Small Arena)
+1. Mischief of the Mimics (Combat - Small Arena)
 Enemies: 3 Chest Mimics
 Description: A room filled with treasure chests—only some of them are real. When approached, the mimics spring to life and attack with quick lunges and bites.
 Twist: One real chest remains, holding a guaranteed high-tier drop.

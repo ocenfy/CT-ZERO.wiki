@@ -19,3 +19,32 @@ Twist: The Duelist vanishes after 30 seconds, leaving behind loot regardless of 
 Objective: Hit 5 floating targets before time runs out.
 Arena: Medium-sized, with shifting platforms and mild hazards (not lethal).
 Twist: The final target moves quickly, requiring well-timed jumps or ranged attacks. Completing the challenge rewards boss-tier loot.
+
+
+***
+
+Floors 21-40 
+
+1. The Wandering Merchant (Resting Area - Large Open Arena)
+Description: A strange traveler has set up camp, offering rare foods and potions in exchange for loot or currency. The player can stock up before the next floors.
+Twist: The merchant offers one item for free, but only if the player can complete a quick reaction-based minigame (e.g., pressing a prompt at the right time).
+
+2. The Second Chance Shrine (Extra Life - Medium Arena)
+Description: A mysterious altar offers a choice: donate a portion of current HP or currency in exchange for a “Mark of the Undying.” If the player dies later in the tower, they are revived with half HP.
+Twist: A hidden enemy may spawn if the player lingers too long, attempting to steal the mark before it can be claimed.
+
+3. The Arcane Duel (Combat - Medium/Large Arena)
+Enemies: 1 Gravity Warlock
+Description: A floating mage wielding gravitational magic challenges the player. It manipulates projectiles and the battlefield, occasionally flipping gravity.
+Attack Patterns:
+Orbital Strike: Creates rotating gravity wells that pull projectiles in before launching them outward.
+Inverted Pulse: Lifts the player into the air before slamming them down.
+Collapse (Low HP Mode): Generates an imploding field that forces players to move carefully or take heavy damage.
+
+4. The Executioner’s Arena (Combat - Medium Arena)
+Enemies: 1 Tower Executioner (Heavy Melee)
+Description: A massive warrior wielding a rusted greatsword. Slow but powerful, capable of wide sweeps and crushing slams.
+Attack Patterns:
+Decisive Blow: After a brief delay, swings in a wide arc, dealing heavy damage.
+Shockwave Stomp: Stomps the ground, stunning nearby players.
+Final Judgment (Low HP Mode): Enters a berserker state, increasing speed and chaining attacks.

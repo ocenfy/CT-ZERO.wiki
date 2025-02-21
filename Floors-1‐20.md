@@ -53,3 +53,43 @@ Vine Smash: Large but slow overhead strike
 Spore Cloud: Releases slowing spores if below half health
 Loot: Boss-tier loot, minor environmental resistance items
 Notes: Second boss, simple but punishing if not careful.
+
+11 - Echoing Stalks (Medium Arena)
+Enemies: 4 Bamboo Sprinters (Fast, straight-line charge attack)
+A fast-paced level where enemies constantly dash in straight lines, forcing the player to sidestep and counter.
+
+12 - Rootbound Brawl (Small Arena)
+Enemies: 2 Root Guardians (Slow melee tanks, one swing attack)
+Simple but tanky foes that encourage baiting attacks before striking back.
+
+13 - Drowning Bog (Medium Arena)
+Enemies: 3 Swamp Leeches (Slow but latch onto the player, reducing movement speed)
+Introduces movement-impairing enemies in a swampy setting.
+
+14 - Thunder Steppe (Medium Arena)
+Enemies: 3 Storm Wisps (Hovering enemies, occasionally drop lightning bolts)
+First real environmental hazard: brief flashes indicate where lightning will strike.
+
+15 - Lurking Predators (Large Arena)
+Enemies: 2 Jungle Panthers (Stealth-based, reveal themselves before pouncing)
+Forces the player to react quickly to ambushes.
+
+16 - Rolling Stone Path (Tiny Open Arena)
+Enemies: None, but large rolling boulders fall at intervals
+A pure dodging challenge, rewarding careful movement and patience.
+
+17 - Thorned Defense (Medium Arena)
+Enemies: 3 Thorn Knights (Melee enemies that reflect a small % of damage)
+Teaches players to approach aggressive melee enemies with caution.
+
+18 - Venom Bloom (Medium Arena)
+Enemies: 2 Toxic Flowers (Stationary turrets that spit poison in arcs)
+Encourages ranged combat or careful movement to avoid poison splashes.
+
+19 - Canyon Winds (Large Arena)
+Enemies: 3 Gale Serpents (Flying enemies, generate wind gusts that push the player)
+First real pushback mechanic, challenging positioning skills.
+
+20 - Guardian of the Deep Grove (Large Arena, Boss Fight)
+Enemy: Elder Treant (Tanky, 2 attacks: Root Snare and Shockwave Slam)
+A high-HP enemy with simple but powerful attacks. Root Snare briefly immobilizes players in place, while Shockwave Slam punishes those too close.
